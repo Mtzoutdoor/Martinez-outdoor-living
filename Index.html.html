@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martinez Outdoor Living | Premium Landscaping, Fencing & Drainage</title>
+    <!-- Google Fonts for Elegant Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Color Palette & Base Styles */
+        :root {
+            --forest-green: #1b3b2b;
+            --gold: #d4af37;
+            --light-bg: #f9f9f9;
+            --white: #ffffff;
+            --text-dark: #222222;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--forest-green);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* 1. Announcement Bar (The Disclaimer) */
+        .announcement-bar {
+            background-color: var(--forest-green);
+            color: var(--gold);
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-bottom: 2px solid var(--gold);
+            letter-spacing: 0.5px;
+        }
+
+        /* Navigation Header */
+        header {
+            background: var(--white);
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--forest-green);
+            text-decoration: none;
+        }
+        .logo span { color: var(--gold); }
+        
+        /* 2. Hero Section */
+        .hero {
+            background: linear-gradient(rgba(27, 59, 43, 0.4), rgba(27, 59, 43, 0.4)), url('https://images.unsplash.com/photo-1558905617-15459d49ef72?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+        }
+        .hero-content h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+        }
+        .btn-gold {
+            background-color: var(--gold);
+            color: var(--forest-green);
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        .btn-gold:hover {
+            background-color: #c29d2e;
+        }
+
+        /* 3. Rebrand & Mission Section */
+        .mission-section {
+            padding: 80px 0;
+            background-color: var(--light-bg);
+            text-align: center;
+        }
+        .mission-box {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .mission-section h2 { font-size: 2.5rem; }
+        .tagline { color: var(--gold); font-weight: 600; text-transform: uppercase; font-size: 0.9rem; }
+
+        /* 4. About Ruben Section */
+        .about-section {
+            padding: 80px 0;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        .about-text { flex: 1; }
+        .about-img { 
+            flex: 1; 
+            background: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=600') no-repeat center center/cover;
+            height: 400px;
+            border-radius: 8px;
+            border-left: 5px solid var(--gold);
+        }
+
+        /* 5. Reviews Section */
+        .reviews-section {
+            background-color: var(--forest-green);
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+        .reviews-section h2 { color: var(--gold); font-size: 2.5rem; }
+        .review-grid {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .review-card {
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 6px;
+            border-top: 3px solid var(--gold);
+            flex: 1;
+        }
+        .stars { color: var(--gold); margin-bottom: 10px; }
+
+        /* 6. Contact & Call Back Section */
+        .contact-section {
+            padding: 80px 0;
+            background-color: var(--light-bg);
+        }
+        .contact-layout {
+            display: flex;
+            gap: 50px;
+        }
+        .contact-info { flex: 1; }
+        .contact-form { 
+            flex: 1.5; 
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .btn-submit {
+            background-color: var(--forest-green);
+            color: var(--white);
+            border: none;
+            padding: 12px 25px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            border-radius: 4px;
+        }
+        .text-option {
+            margin-top: 30px;
+            text-align: center;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+        .btn-text {
+            display: inline-block;
+            color: var(--forest-green);
+            border: 2px solid var(--forest-green);
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+            border-radius: 4px;
+        }
+        .btn-text:hover {
+            background-color: var(--forest-green);
+            color: var(--white);
+        }
+
+        /* Footer */
+        footer {
+            background: #11251b;
+            color: #aaa;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.85rem;
+            border-top: 1px solid var(--gold);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .about-section, .contact-layout, .review-grid { flex-direction: column; }
+            .hero-content h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. The Disclaimer Banner -->
+    <div class="announcement-bar">
+        ✨ PROUD ANNOUNCEMENT: Good Bros Sprinkler & Drainage is now Martinez Outdoor Living! We’re expanding to meet all your outdoor needs.
+    </div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Martinez <span>Outdoor Living</span></a>
+            <a href="#contact" class="btn-gold" style="padding: 8px 20px; font-size: 0.9rem;">Request Quote</a>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Elevate Your Custom Landscape</h1>
+            <p>From precision drainage networks to premium privacy fences and outdoor renovations, we build outdoor spaces meant for luxury living.</p>
+            <a href="#contact" class="btn-gold">Book a Consultation</a>
+        </div>
+    </section>
+
+    <!-- 3. Mission & Rebrand Chapter -->
+    <section class="mission-section">
+        <div class="container mission-box">
+            <p class="tagline">Our Mission Statement</p>
+            <h2>Engineering Beauty, Anchoring Quality</h2>
+            <p style="font-size: 1.1rem; italic; max-width: 750px; margin: 20px auto;">
+                "At Martinez Outdoor Living, our mission is to deliver uncompromising excellence in craftsmanship, transforms backyards into private sanctuaries, and protect properties with absolute technical precision."
+            </p>
+            <p style="color: #666; max-width: 700px; margin: 20px auto 0 auto; font-size: 0.95rem;">
+                As <strong>Good Bros Sprinkler & Drainage</strong>, you trusted us to perfect what's underground. As we expand our scope into complete structural outdoor designs—including custom wood fencing and stonework—our relentless commitment to elite service remains unchanged.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. About Us: Ruben's Story -->
+    <section class="container about-section">
+        <div class="about-text">
+            <p class="tagline">Our Roots</p>
+            <h2>Built From The Ground Up</h2>
+            <p>
+                Five years ago, our founder <strong>Ruben Martinez</strong> set out with a single truck, a shovel, and an unshakeable vision: to build a service company centered entirely around integrity and premium execution. What started as a dedicated drainage and sprinkler company has grown into a full-scale outdoor living transformation team.
+            </p>
+            <p>
+                Ruben’s hands-on leadership style ensures that no shortcuts are ever taken on your property. Every fence post laid, every drainage system leveled, and every stone set is backed by five years of local trust and an ongoing commitment to absolute excellence. 
+            </p>
+        </div>
+        <div class="about-img"></div>
+    </section>
+
+    <!-- 5. Past Reviews Section -->
+    <section class="reviews-section">
+        <div class="container">
+            <p class="tagline" style="color: var(--gold);">Testimonials</p>
+            <h2>Trusted by Your Neighbors</h2>
+            
+            <div class="review-grid">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Ruben handled our drainage issues years ago as Good Bros. When we heard he expanded to fencing under Martinez Outdoor Living, we immediately hired him to replace our entire backyard perimeter. Incredible work!"</p>
+                    <strong style="color: var(--gold); font-size: 0.9rem;">— Mark T.</strong>
+                </div>
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Absolute professionals. They are communicative, prompt, and Ruben personally walked us through the site plan before starting. Our outdoor lawn layout looks stunning."</p>
+                    <strong style="color: var(--gold); font-size: 0.9rem;">— Sarah L.</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Call Back Request & Text Message Option -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-layout">
+            
+            <div class="contact-info">
+                <p class="tagline">Let's Connect</p>
+                <h2>Ready to Start Your Project?</h2>
+                <p>Fill out our short form to request a prompt phone call back from our project management crew. We will discuss your layout ideas, look up your parcel details, and schedule an on-site estimation.</p>
+                
+                <!-- Explicit Text Feature -->
+                <div class="text-option">
+                    <h3 style="margin-bottom: 5px;">Prefer Texting?</h3>
+                    <p style="font-size: 0.9rem; color: #555; margin-top: 0;">Skip the forms and text our service desk directly for a rapid response.</p>
+                    <!-- Replace phone number with yours -->
+                    <a href="sms:+11234567890?&body=Hi%20Martinez%20Outdoor%20Living,%20I'd%20like%20to%20get%20a%20quote%20for..." class="btn-text">📱 Text Our Business Line</a>
+                </div>
+            </div>
+
+            <!-- Call Back Request Form -->
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Your Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (For Call Back)</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="(512) 555-0199">
+                </div>
+                <div class="form-group">
+                    <label for="project">What are we building for you?</label>
+                    <input type="text" id="project" name="project" placeholder="e.g., Fencing, Drainage Fix, Complete Backyard Makeover">
+                </div>
+                <div class="form-group">
+                    <label for="details">Short Project Details</label>
+                    <textarea id="details" name="details" rows="4" placeholder="Tell us a bit about your property goals..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Request Call Back</button>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Martinez Outdoor Living. All rights reserved.</p>
+        <p style="font-size: 0.75rem; color: #666; margin-top: 5px;">Built on the foundation and trust established by Good Bros Sprinkler & Drainage.</p>
+    </footer>
+
+</body>
+</html>
